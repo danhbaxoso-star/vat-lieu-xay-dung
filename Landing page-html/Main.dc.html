@@ -1,0 +1,384 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--surface-100:#f6f5f1;--surface-200:#e9e7e0;--surface-raised:#ffffff;--ink:#1c211d;--ink-muted:#4a514b;--border:#d2d0c8;--border-strong:#7a8078;--brand:#1f6b3a;--brand-strong:#144d28;--brand-tint:#dcebe0;--on-brand:#ffffff;--stone:#6b7068;--accent:#f2b705;--on-accent:#1c211d;--danger:#b3261e;--focus-ring:#0f3d20;--shadow-card:0 1px 2px rgba(28,33,29,0.12);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-12:48px;--radius-sm:2px;--radius-md:4px;--radius-lg:8px;--font-display:"Barlow Condensed", "Be Vietnam Pro", system-ui, sans-serif;--font-sans:"Be Vietnam Pro", system-ui, sans-serif;--text-display-xl:700 64px/60px var(--font-display);--text-display-lg:700 44px/44px var(--font-display);--text-heading:700 30px/34px var(--font-display);--text-price:700 28px/32px var(--font-display);--text-body-lg:400 18px/28px var(--font-sans);--text-body:400 16px/24px var(--font-sans);--text-small:400 14px/20px var(--font-sans);--text-label:600 13px/16px var(--font-sans);}}</style>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Trang chủ vật liệu xây dựng</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&amp;family=Be+Vietnam+Pro:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f6f5f1;color:#1c211d;font-family:"Be Vietnam Pro",system-ui,sans-serif}
+a{color:#1f6b3a}a:hover{color:#144d28}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #0f3d20;outline-offset:2px}
+.btn-primary:hover{background:#144d28!important;color:#ffffff!important}
+.btn-ghost:hover{background:#e9e7e0!important;color:#1c211d!important}
+.nav a:hover{color:#144d28}
+.bk{flex:0 0 88px;height:40px;border-radius:2px}
+.bk-brand{background:#1f6b3a}.bk-strong{background:#144d28}.bk-stone{background:#6b7068}.bk-tint{background:#dcebe0}
+.off{margin-left:-47px}
+.card:hover{border-color:#7a8078!important}
+.fab-wrap{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+.fab{position:relative;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;box-shadow:0 4px 12px rgba(28,33,29,0.28);text-decoration:none;transition:transform .15s ease}
+.fab:hover{transform:scale(1.06)}
+.fab-zalo{background:#0068ff;color:#ffffff;font:700 15px/1 "Be Vietnam Pro",system-ui,sans-serif;letter-spacing:-0.2px}
+.fab-zalo:hover{color:#ffffff}
+.fab-mess{background:#0084ff}
+.fab-call{background:#1f6b3a}
+.fab-call::before{content:"";position:absolute;inset:0;border-radius:50%;background:#1f6b3a;opacity:.5;animation:fab-pulse 1.8s ease-out infinite;z-index:-1}
+@keyframes fab-pulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.6);opacity:0}}
+.fab-tip{position:absolute;right:68px;top:50%;transform:translateY(-50%);white-space:nowrap;background:#1c211d;color:#ffffff;font:600 13px/16px "Be Vietnam Pro",system-ui,sans-serif;letter-spacing:.4px;padding:8px 10px;border-radius:4px;opacity:0;pointer-events:none;transition:opacity .15s ease}
+.fab:hover .fab-tip,.fab:focus-visible .fab-tip{opacity:1}
+@media (max-width:640px){.fab-wrap{right:12px;bottom:12px;gap:10px}.fab{width:50px;height:50px}.fab-tip{display:none}}
+@media (prefers-reduced-motion:reduce){.fab-call::before{animation:none}.fab{transition:none}}
+.est-input{min-height:52px;box-sizing:border-box;padding:0 12px;border:1px solid #7a8078;border-radius:4px;font-family:'Be Vietnam Pro',system-ui,sans-serif;font-size:18px;background:#ffffff;color:#1c211d;width:100%}
+.est-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:14px 0;border-top:1px solid #d2d0c8;flex-wrap:wrap}
+.est-row:first-child{border-top:0;padding-top:0}
+.est-qty{font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:28px;line-height:32px;color:#1c211d}
+.est-unit{font-size:14px;line-height:20px;color:#4a514b;font-weight:400;font-family:'Be Vietnam Pro',system-ui,sans-serif}
+</style>
+</helmet>
+<div style="width:100%;background:#f6f5f1;font-family:'Be Vietnam Pro',system-ui,sans-serif;color:#1c211d">
+
+<!-- Header -->
+<header style="border-bottom:1px solid #d2d0c8;background:#f6f5f1">
+<div style="max-width:1200px;margin:0 auto;padding:16px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<a href="#dau-trang" style="font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:32px;line-height:36px;color:#1f6b3a;text-decoration:none">[TÊN THƯƠNG HIỆU]</a>
+<nav class="nav" style="display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center">
+<a href="#san-pham" style="font-size:15px;color:#1c211d;text-decoration:none;padding:12px 0">Vật liệu</a>
+<a href="#cam-ket" style="font-size:15px;color:#1c211d;text-decoration:none;padding:12px 0">Cam kết</a>
+<a href="#cach-dat" style="font-size:15px;color:#1c211d;text-decoration:none;padding:12px 0">Cách đặt hàng</a>
+<a href="#du-toan" style="font-size:15px;color:#1c211d;text-decoration:none;padding:12px 0">Dự toán vật tư</a>
+<a href="#lien-he" style="font-size:15px;color:#1c211d;text-decoration:none;padding:12px 0">Liên hệ</a>
+<a class="btn-primary" href="#bao-gia" style="display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:0 20px;background:#1f6b3a;color:#ffffff;border-radius:4px;font-size:13px;font-weight:600;letter-spacing:0.4px;text-decoration:none">Nhận báo giá</a>
+</nav>
+</div>
+</header>
+
+<!-- Hero -->
+<section id="dau-trang" style="max-width:1200px;margin:0 auto;padding:64px 24px 72px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:999 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<span style="font-size:13px;line-height:16px;font-weight:600;letter-spacing:0.4px;color:#144d28;background:#dcebe0;border-radius:2px;padding:6px 10px;align-self:flex-start">Mua bán vật liệu xây dựng · [KHU VỰC PHỤC VỤ]</span>
+<h1 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:clamp(44px,7vw,64px);line-height:0.94;letter-spacing:-0.5px;color:#1c211d;text-wrap:balance">Vật liệu đúng chủng loại, đủ cân, giao tận chân công trình</h1>
+<p style="margin:0;font-size:18px;line-height:28px;color:#4a514b;max-width:560px;text-wrap:pretty">Xi măng, thép, gạch, cát đá, sơn và vật tư hoàn thiện cho nhà ở và công trình dân dụng. Chúng tôi báo giá rõ ràng, giao đúng hẹn để công trình của quý khách không phải dừng vì thiếu vật liệu.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+<a class="btn-primary" href="#bao-gia" style="display:inline-flex;align-items:center;justify-content:center;min-height:52px;box-sizing:border-box;padding:0 28px;background:#1f6b3a;color:#ffffff;border-radius:4px;font-size:15px;font-weight:600;letter-spacing:0.4px;text-decoration:none">Nhận báo giá trong 30 phút</a>
+<a class="btn-ghost" href="#san-pham" style="display:inline-flex;align-items:center;justify-content:center;min-height:52px;box-sizing:border-box;padding:0 28px;background:transparent;color:#1c211d;border:1px solid #7a8078;border-radius:4px;font-size:15px;font-weight:600;letter-spacing:0.4px;text-decoration:none">Xem danh mục vật liệu</a>
+</div>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">Giá đã gồm vận chuyển trong bán kính 15 km. Gọi [SỐ ĐIỆN THOẠI] để đặt hàng nhanh.</p>
+</div>
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<div aria-hidden="true" style="height:414px;overflow:hidden;border-radius:8px;background:#e9e7e0;padding:6px 0 0;box-sizing:border-box;display:flex;flex-direction:column;gap:6px">
+<sc-for list="{{rows}}" as="row" hint-placeholder-count="9">
+<div class="{{row.cls}}" style="display:flex;gap:6px">
+<sc-for list="{{row.bricks}}" as="b" hint-placeholder-count="9">
+<div class="{{b.cls}}"></div>
+</sc-for>
+</div>
+</sc-for>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+<span style="font-size:13px;line-height:16px;font-weight:600;letter-spacing:0.4px;background:#f2b705;color:#1c211d;border-radius:2px;padding:6px 10px">Giao trong 24 giờ</span>
+<span style="font-size:14px;line-height:20px;color:#4a514b">Từ lúc chốt đơn đến khi hàng tới công trình.</span>
+</div>
+</div>
+</section>
+
+<!-- Cam kết -->
+<section id="cam-ket" style="background:#ffffff;border-top:1px solid #d2d0c8;border-bottom:1px solid #d2d0c8">
+<div style="max-width:1200px;margin:0 auto;padding:48px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f6b3a" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M2 6h12v10H2z"></path><path d="M14 10h4l4 3v3h-8"></path><circle cx="7" cy="18" r="2"></circle><circle cx="18" cy="18" r="2"></circle></svg>
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:26px;line-height:30px">Giao tận chân công trình trong 24 giờ</h3>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">Giá đã gồm vận chuyển trong bán kính 15 km. Ngoài phạm vi này, phí giao ghi rõ trong báo giá.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f6b3a" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M5 3h10l4 4v14H5z"></path><path d="M9 14l2 2 4-4"></path></svg>
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:26px;line-height:30px">Đúng chủng loại, đủ cân, có CO/CQ</h3>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">Thép và vật tư chính đi kèm chứng chỉ xuất xứ, chất lượng khi quý khách yêu cầu.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f6b3a" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:26px;line-height:30px">Báo giá trong 30 phút</h3>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">Gửi danh sách vật liệu và địa chỉ công trình, quý khách nhận bảng giá chi tiết trong giờ làm việc.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f6b3a" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 3h9l9 9-9 9-9-9z"></path><path d="M7.5 7.5h.01"></path></svg>
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:26px;line-height:30px">Giá niêm yết rõ ràng</h3>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">Mỗi mặt hàng ghi đủ quy cách, đơn vị bán, đơn giá và điều kiện giao, không phát sinh khi nhận hàng.</p>
+</div>
+</div>
+</section>
+
+<!-- Sản phẩm -->
+<section id="san-pham" style="max-width:1200px;margin:0 auto;padding:72px 24px 24px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px">
+<h2 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:44px;line-height:44px">Vật liệu chúng tôi cung cấp</h2>
+<p style="margin:0;font-size:16px;line-height:24px;color:#4a514b">Từ phần thô đến hoàn thiện, quy cách theo tiêu chuẩn TCVN. Giá thay đổi theo ngày và theo khu vực giao, gửi yêu cầu để nhận báo giá chính xác.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:24px">
+
+<article class="card" style="background:#ffffff;border:1px solid #d2d0c8;border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:16px">
+<div style="aspect-ratio:4/3;background:#e9e7e0;border-radius:2px;display:flex;align-items:center;justify-content:center;gap:8px;color:#4a514b;font-size:13px;font-weight:600;letter-spacing:0.4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4a514b" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 5h18v14H3z"></path><path d="M3 15l5-5 5 5 3-3 5 5"></path></svg>Ảnh thật: xi măng</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:30px;line-height:34px">Xi măng</h3>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">PCB40 theo TCVN 6260 · bao 50 kg · [THƯƠNG HIỆU]</p>
+</div>
+<div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid #d2d0c8;padding-top:16px;flex-wrap:wrap">
+<span style="font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:28px;line-height:32px">[GIÁ] ₫ / bao 50 kg</span>
+<a href="#bao-gia" style="font-size:14px;font-weight:600;text-decoration:none">Hỏi giá theo lô</a>
+</div>
+</article>
+
+<article class="card" style="background:#ffffff;border:1px solid #d2d0c8;border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:16px">
+<div style="aspect-ratio:4/3;background:#e9e7e0;border-radius:2px;display:flex;align-items:center;justify-content:center;gap:8px;color:#4a514b;font-size:13px;font-weight:600;letter-spacing:0.4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4a514b" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 5h18v14H3z"></path><path d="M3 15l5-5 5 5 3-3 5 5"></path></svg>Ảnh thật: thép xây dựng</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:30px;line-height:34px">Thép xây dựng</h3>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">Thép cuộn CB240-T, thép thanh vằn CB300-V, CB400-V · TCVN 1651 · có CO/CQ</p>
+</div>
+<div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid #d2d0c8;padding-top:16px;flex-wrap:wrap">
+<span style="font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:28px;line-height:32px">[GIÁ] ₫ / tấn</span>
+<a href="#bao-gia" style="font-size:14px;font-weight:600;text-decoration:none">Hỏi giá theo lô</a>
+</div>
+</article>
+
+<article class="card" style="background:#ffffff;border:1px solid #d2d0c8;border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:16px">
+<div style="aspect-ratio:4/3;background:#e9e7e0;border-radius:2px;display:flex;align-items:center;justify-content:center;gap:8px;color:#4a514b;font-size:13px;font-weight:600;letter-spacing:0.4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4a514b" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 5h18v14H3z"></path><path d="M3 15l5-5 5 5 3-3 5 5"></path></svg>Ảnh thật: gạch xây</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:30px;line-height:34px">Gạch xây và gạch ốp lát</h3>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">Gạch xây 2 lỗ, 4 lỗ (TCVN 1450), gạch lát nền · [NHÀ SẢN XUẤT]</p>
+</div>
+<div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid #d2d0c8;padding-top:16px;flex-wrap:wrap">
+<span style="font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:28px;line-height:32px">[GIÁ] ₫ / viên</span>
+<a href="#bao-gia" style="font-size:14px;font-weight:600;text-decoration:none">Hỏi giá theo lô</a>
+</div>
+</article>
+
+<article class="card" style="background:#ffffff;border:1px solid #d2d0c8;border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:16px">
+<div style="aspect-ratio:4/3;background:#e9e7e0;border-radius:2px;display:flex;align-items:center;justify-content:center;gap:8px;color:#4a514b;font-size:13px;font-weight:600;letter-spacing:0.4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4a514b" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 5h18v14H3z"></path><path d="M3 15l5-5 5 5 3-3 5 5"></path></svg>Ảnh thật: cát, đá, sỏi</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:30px;line-height:34px">Cát, đá, sỏi</h3>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">Cát xây tô, cát bê tông, đá 1×2 · giao theo khối</p>
+</div>
+<div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid #d2d0c8;padding-top:16px;flex-wrap:wrap">
+<span style="font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:28px;line-height:32px">[GIÁ] ₫ / 1 m³</span>
+<a href="#bao-gia" style="font-size:14px;font-weight:600;text-decoration:none">Hỏi giá theo lô</a>
+</div>
+</article>
+
+<article class="card" style="background:#ffffff;border:1px solid #d2d0c8;border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:16px">
+<div style="aspect-ratio:4/3;background:#e9e7e0;border-radius:2px;display:flex;align-items:center;justify-content:center;gap:8px;color:#4a514b;font-size:13px;font-weight:600;letter-spacing:0.4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4a514b" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 5h18v14H3z"></path><path d="M3 15l5-5 5 5 3-3 5 5"></path></svg>Ảnh thật: sơn, chống thấm</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:30px;line-height:34px">Sơn và chống thấm</h3>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">Sơn nước nội và ngoại thất, chất chống thấm · [THƯƠNG HIỆU]</p>
+</div>
+<div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid #d2d0c8;padding-top:16px;flex-wrap:wrap">
+<span style="font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:28px;line-height:32px">[GIÁ] ₫ / thùng</span>
+<a href="#bao-gia" style="font-size:14px;font-weight:600;text-decoration:none">Hỏi giá theo lô</a>
+</div>
+</article>
+
+<article class="card" style="background:#ffffff;border:1px solid #d2d0c8;border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:16px">
+<div style="aspect-ratio:4/3;background:#e9e7e0;border-radius:2px;display:flex;align-items:center;justify-content:center;gap:8px;color:#4a514b;font-size:13px;font-weight:600;letter-spacing:0.4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4a514b" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 5h18v14H3z"></path><path d="M3 15l5-5 5 5 3-3 5 5"></path></svg>Ảnh thật: ống nước, điện</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:30px;line-height:34px">Ống nước và vật tư điện</h3>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">Ống PVC, ống PPR, phụ kiện, dây điện · [THƯƠNG HIỆU]</p>
+</div>
+<div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid #d2d0c8;padding-top:16px;flex-wrap:wrap">
+<span style="font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:28px;line-height:32px">[GIÁ] ₫ / mét</span>
+<a href="#bao-gia" style="font-size:14px;font-weight:600;text-decoration:none">Hỏi giá theo lô</a>
+</div>
+</article>
+
+</div>
+</section>
+
+<!-- Cách đặt hàng -->
+<section id="cach-dat" style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;flex-direction:column;gap:32px">
+<h2 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:44px;line-height:44px">Đặt vật liệu trong ba bước</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:24px">
+<div style="background:#e9e7e0;border-radius:4px;padding:24px;display:flex;flex-direction:column;gap:12px">
+<span style="font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:64px;line-height:60px;color:#1f6b3a">1</span>
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:30px;line-height:34px">Gửi danh sách vật liệu</h3>
+<p style="margin:0;font-size:16px;line-height:24px;color:#4a514b">Gọi điện hoặc điền biểu mẫu bên dưới: loại vật liệu, số lượng và địa chỉ công trình.</p>
+</div>
+<div style="background:#e9e7e0;border-radius:4px;padding:24px;display:flex;flex-direction:column;gap:12px">
+<span style="font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:64px;line-height:60px;color:#1f6b3a">2</span>
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:30px;line-height:34px">Nhận bảng giá chi tiết</h3>
+<p style="margin:0;font-size:16px;line-height:24px;color:#4a514b">Báo giá ghi rõ quy cách, đơn giá, phí giao và thời gian giao hàng, gửi trong 30 phút.</p>
+</div>
+<div style="background:#e9e7e0;border-radius:4px;padding:24px;display:flex;flex-direction:column;gap:12px">
+<span style="font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:64px;line-height:60px;color:#1f6b3a">3</span>
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:30px;line-height:34px">Nhận hàng tại công trình</h3>
+<p style="margin:0;font-size:16px;line-height:24px;color:#4a514b">Hàng giao tận nơi trong 24 giờ. Quý khách kiểm tra chủng loại và số lượng ngay khi nhận.</p>
+</div>
+</div>
+</section>
+
+<!-- Dự toán vật tư -->
+<section id="du-toan" style="background:#ffffff;border-top:1px solid #d2d0c8">
+<div style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<span style="font-size:13px;line-height:16px;font-weight:600;letter-spacing:0.4px;color:#144d28;background:#dcebe0;border-radius:2px;padding:6px 10px;align-self:flex-start">Công cụ miễn phí</span>
+<h2 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:44px;line-height:44px">Dự toán nhanh vật tư phần thô</h2>
+<p style="margin:0;font-size:16px;line-height:24px;color:#4a514b;text-wrap:pretty">Nhập diện tích một sàn và số tầng, chúng tôi ước tính lượng xi măng, thép, gạch, cát, đá cho nhà phố bê tông cốt thép thông thường.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:16px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<label for="dt-dien-tich" style="font-size:13px;line-height:16px;font-weight:600;letter-spacing:0.4px;color:#1c211d">Diện tích một sàn (m²)</label>
+<input id="dt-dien-tich" class="est-input" type="text" inputmode="decimal" autocomplete="off" placeholder="Ví dụ: 80" value="{{area}}" oninput="{{onArea}}">
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<label for="dt-so-tang" style="font-size:13px;line-height:16px;font-weight:600;letter-spacing:0.4px;color:#1c211d">Số tầng (kể cả tầng trệt)</label>
+<input id="dt-so-tang" class="est-input" type="text" inputmode="numeric" autocomplete="off" placeholder="Ví dụ: 3" value="{{floors}}" oninput="{{onFloors}}">
+</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">Tổng diện tích sàn: <strong style="color:#1c211d">{{totalText}}</strong></p>
+<p style="margin:0;font-size:13px;line-height:20px;color:#4a514b;border-left:3px solid #f2b705;padding-left:12px">Số liệu chỉ để tham khảo, tính theo định mức trung bình trên mỗi m² sàn, chưa gồm móng đặc biệt, mái ngói và phần hoàn thiện. Kỹ sư của chúng tôi sẽ bóc tách chính xác theo bản vẽ khi quý khách gửi yêu cầu.</p>
+</div>
+<div style="flex:1 1 400px;min-width:0;background:#f6f5f1;border:1px solid #d2d0c8;border-radius:4px;padding:24px;display:flex;flex-direction:column;gap:20px;box-sizing:border-box">
+<h3 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:30px;line-height:34px">Lượng vật tư ước tính</h3>
+<sc-if value="{{hasResult}}">
+<div>
+<sc-for list="{{items}}" as="it" hint-placeholder-count="5">
+<div class="est-row">
+<span style="font-size:16px;line-height:24px;font-weight:600">{{it.name}}</span>
+<span class="est-qty">{{it.qty}} <span class="est-unit">{{it.unit}}</span></span>
+</div>
+</sc-for>
+</div>
+<a class="btn-primary" href="#bao-gia" onclick="{{onSend}}" style="display:inline-flex;align-items:center;justify-content:center;min-height:52px;box-sizing:border-box;padding:0 28px;background:#1f6b3a;color:#ffffff;border-radius:4px;font-size:15px;font-weight:600;letter-spacing:0.4px;text-decoration:none;text-align:center">Gửi dự toán này để nhận báo giá</a>
+</sc-if>
+<sc-if value="{{noResult}}">
+<p style="margin:0;font-size:16px;line-height:24px;color:#4a514b">Nhập diện tích và số tầng để xem kết quả.</p>
+</sc-if>
+</div>
+</div>
+</section>
+
+<!-- Báo giá -->
+<section id="bao-gia" style="background:#1f6b3a">
+<div style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:44px;line-height:44px;color:#ffffff">Cần báo giá cho công trình?</h2>
+<p style="margin:0;font-size:18px;line-height:28px;color:#ffffff;text-wrap:pretty">Điền thông tin, chúng tôi gọi lại và gửi bảng giá trong 30 phút. Quý khách cũng có thể gọi thẳng [SỐ ĐIỆN THOẠI].</p>
+</div>
+<form style="flex:1 1 400px;min-width:0;background:#ffffff;border-radius:4px;padding:24px;display:flex;flex-direction:column;gap:16px;box-sizing:border-box">
+<div style="display:flex;flex-direction:column;gap:8px">
+<label for="ho-ten" style="font-size:13px;line-height:16px;font-weight:600;letter-spacing:0.4px;color:#1c211d">Họ và tên</label>
+<input id="ho-ten" type="text" style="min-height:48px;box-sizing:border-box;padding:0 12px;border:1px solid #7a8078;border-radius:4px;font-family:'Be Vietnam Pro',system-ui,sans-serif;font-size:16px;background:#ffffff;color:#1c211d">
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<label for="sdt" style="font-size:13px;line-height:16px;font-weight:600;letter-spacing:0.4px;color:#1c211d">Số điện thoại</label>
+<input id="sdt" type="tel" style="min-height:48px;box-sizing:border-box;padding:0 12px;border:1px solid #7a8078;border-radius:4px;font-family:'Be Vietnam Pro',system-ui,sans-serif;font-size:16px;background:#ffffff;color:#1c211d">
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<label for="dia-chi" style="font-size:13px;line-height:16px;font-weight:600;letter-spacing:0.4px;color:#1c211d">Địa chỉ công trình</label>
+<input id="dia-chi" type="text" style="min-height:48px;box-sizing:border-box;padding:0 12px;border:1px solid #7a8078;border-radius:4px;font-family:'Be Vietnam Pro',system-ui,sans-serif;font-size:16px;background:#ffffff;color:#1c211d">
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<label for="vat-lieu" style="font-size:13px;line-height:16px;font-weight:600;letter-spacing:0.4px;color:#1c211d">Vật liệu và số lượng cần mua</label>
+<textarea id="vat-lieu" rows="4" style="box-sizing:border-box;padding:12px;border:1px solid #7a8078;border-radius:4px;font-family:'Be Vietnam Pro',system-ui,sans-serif;font-size:16px;line-height:24px;background:#ffffff;color:#1c211d;resize:vertical"></textarea>
+</div>
+<button class="btn-primary" type="button" style="min-height:52px;padding:0 28px;background:#1f6b3a;color:#ffffff;border:0;border-radius:4px;font-family:'Be Vietnam Pro',system-ui,sans-serif;font-size:15px;font-weight:600;letter-spacing:0.4px;cursor:pointer">Gửi yêu cầu báo giá</button>
+</form>
+</div>
+</section>
+
+<!-- Liên hệ -->
+<footer id="lien-he" style="background:#e9e7e0">
+<div style="max-width:1200px;margin:0 auto;padding:48px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<span style="font-family:'Barlow Condensed','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:32px;line-height:36px;color:#1f6b3a">[TÊN THƯƠNG HIỆU]</span>
+<p style="margin:0;font-size:14px;line-height:20px;color:#4a514b">Mua bán vật liệu xây dựng. Giá rõ ràng, hàng đúng chủng loại, giao tận chân công trình.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<span style="font-size:13px;line-height:16px;font-weight:600;letter-spacing:0.4px">Cửa hàng và kho</span>
+<span style="font-size:14px;line-height:20px;color:#4a514b">[ĐỊA CHỈ CỬA HÀNG / KHO HÀNG]</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<span style="font-size:13px;line-height:16px;font-weight:600;letter-spacing:0.4px">Liên hệ</span>
+<span style="font-size:14px;line-height:20px;color:#4a514b">Điện thoại: [SỐ ĐIỆN THOẠI]</span>
+<span style="font-size:14px;line-height:20px;color:#4a514b">Giờ làm việc: [GIỜ LÀM VIỆC]</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<span style="font-size:13px;line-height:16px;font-weight:600;letter-spacing:0.4px">Pháp lý</span>
+<span style="font-size:14px;line-height:20px;color:#4a514b">[TÊN HỘ KINH DOANH / CÔNG TY]</span>
+<span style="font-size:14px;line-height:20px;color:#4a514b">Mã số thuế: [MÃ SỐ THUẾ]</span>
+</div>
+</div>
+</footer>
+
+
+<!-- Nút liên hệ nổi -->
+<div class="fab-wrap" aria-label="Liên hệ nhanh">
+<a class="fab fab-zalo" href="https://zalo.me/0900000000" target="_blank" rel="noopener" aria-label="Nhắn Zalo">Zalo<span class="fab-tip">Nhắn Zalo</span></a>
+<a class="fab fab-mess" href="https://m.me/TEN-TRANG-FACEBOOK" target="_blank" rel="noopener" aria-label="Nhắn Messenger"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M12 2C6.4 2 2 6.1 2 11.3c0 2.9 1.4 5.5 3.7 7.2V22l3.4-1.9c.9.3 1.9.4 2.9.4 5.6 0 10-4.1 10-9.3S17.6 2 12 2zm1 12.5-2.5-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7-5.5 5.8z"></path></svg><span class="fab-tip">Nhắn Messenger</span></a>
+<a class="fab fab-call" href="tel:0900000000" aria-label="Gọi điện"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"></path></svg><span class="fab-tip">Gọi 0900 000 000</span></a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3500}}'>
+class Component extends DCLogic {
+renderVals() {
+const palette = ['bk-brand', 'bk-strong', 'bk-stone', 'bk-brand', 'bk-tint', 'bk-stone', 'bk-strong'];
+const rows = [];
+for (let r = 0; r < 9; r++) {
+const bricks = [];
+for (let c = 0; c < 10; c++) {
+bricks.push({ cls: 'bk ' + palette[(r * 2 + c * 3) % 7] });
+}
+rows.push({ cls: r % 2 === 1 ? 'off' : '', bricks: bricks });
+}
+const st = this.state || {};
+const area = st.area != null ? st.area : '';
+const floors = st.floors != null ? st.floors : '';
+const a = parseFloat(String(area).replace(',', '.'));
+const f = parseInt(floors, 10);
+const ok = a > 0 && f > 0;
+const total = ok ? a * f : 0;
+const fmt = (n) => Math.round(n).toLocaleString('vi-VN');
+const rng = (lo, hi, dec) => {
+if (dec) { const d = (n) => n.toLocaleString('vi-VN', { maximumFractionDigits: 1, minimumFractionDigits: 1 }); return d(lo) + ' – ' + d(hi); }
+return fmt(lo) + ' – ' + fmt(hi);
+};
+// Định mức trung bình trên 1 m² sàn (nhà phố BTCT): xi măng 2,6–3,2 bao 50 kg; thép 40–50 kg; gạch 220–280 viên; cát 0,5–0,6 m³; đá 0,3–0,35 m³
+const items = ok ? [
+{ name: 'Xi măng (bao 50 kg)', qty: rng(total * 2.6, total * 3.2), unit: 'bao' },
+{ name: 'Thép xây dựng', qty: rng(total * 0.040, total * 0.050, true), unit: 'tấn' },
+{ name: 'Gạch xây', qty: rng(total * 220, total * 280), unit: 'viên' },
+{ name: 'Cát xây, tô, bê tông', qty: rng(total * 0.5, total * 0.6), unit: 'm³' },
+{ name: 'Đá 1×2', qty: rng(total * 0.30, total * 0.35), unit: 'm³' }
+] : [];
+const self = this;
+return {
+rows: rows,
+area: area,
+floors: floors,
+hasResult: ok,
+noResult: !ok,
+items: items,
+totalText: ok ? fmt(total) + ' m²' : '—',
+onArea: (e) => self.setState({ area: e.target.value }),
+onFloors: (e) => self.setState({ floors: e.target.value }),
+onSend: () => {
+const box = document.getElementById('vat-lieu');
+if (!box || !ok) return;
+const lines = ['Dự toán sơ bộ: ' + fmt(a) + ' m² × ' + f + ' tầng = ' + fmt(total) + ' m² sàn'];
+items.forEach((it) => lines.push('- ' + it.name + ': ' + it.qty + ' ' + it.unit));
+lines.push('Nhờ báo giá giúp tôi.');
+box.value = lines.join('\n');
+}
+};
+}
+}
+</script>
+</body>
+</html>
